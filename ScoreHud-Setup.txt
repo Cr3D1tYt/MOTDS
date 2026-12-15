@@ -1,0 +1,83 @@
+SCOREHUD SETUP (PocketMine 5)
+=============================
+
+1) INSTALL
+   Put these in plugins/ and restart once:
+   - ScoreHud.phar
+   - RankSystem.phar
+   - BedrockEconomy.phar
+   - BedrockEconomyScore.phar
+   Then stop the server and edit the files in plugin_data/ScoreHud/
+
+2) scorehud.yml  (what players see)
+-----------------------------------
+titles:
+  flicker: false
+  period: 5
+  title: "§l§6MY SERVER"
+
+default-board:
+- ""
+- "§fName: §e{scorehud.name}"
+- "§fRank: §b{ranksystem.highest_rank}"
+- "§fMoney: §a{bedrockeconomy.balance}"
+- "§fTop: §d#{bedrockeconomy.position}"
+- ""
+- "§fOnline: §a{scorehud.online}§7/§c{scorehud.max_online}"
+- ""
+- "§eplay.yourserver.net"
+
+(max 15 lines)
+
+Different board per world (needs multi-world.active: true):
+scoreboards:
+  "world":
+    lines:
+    - "§dName: §5{scorehud.name}"
+    - "§bOnline: §a{scorehud.online}"
+  "world 2":
+    lines:
+    - "§dTPS: §5{scorehud.tps}"
+
+3) config.yml  (options)
+------------------------
+line-update-mode: single        # single = only changed tags update (best), complete = redraw all
+tag-factory:
+  enable: true                  # built-in {scorehud.*} tags
+  update-period: 5              # seconds between live tag refreshes
+  enable-memory-tags: false     # memory tags, can lower performance
+multi-world:
+  active: false                 # true = different board per world
+  use-default: false            # true = unlisted worlds get default-board
+disabled-worlds:                # worlds with NO scoreboard (defaults are "world 1", "world 2")
+- "world 1"
+- "world 2"
+time:
+  zone: false                   # false = server time, or "America/New_York"
+  format:
+    time: "H:i:s"
+    date: "d-m-Y"
+
+4) TAGS
+-------
+ScoreHud:
+  {scorehud.name} {scorehud.online} {scorehud.max_online} {scorehud.tps}
+  {scorehud.load} {scorehud.time} {scorehud.date} {scorehud.ping}
+  {scorehud.health} {scorehud.max_health} {scorehud.xp_level}
+  {scorehud.xp_progress} {scorehud.xp_remainder} {scorehud.xp_current_total}
+  {scorehud.x} {scorehud.y} {scorehud.z}
+  {scorehud.world_name} {scorehud.world_folder_name} {scorehud.world_player_count}
+  {scorehud.item_name} {scorehud.item_count}
+  Memory (off by default): {scorehud.memory_main_thread} {scorehud.memory_total}
+  {scorehud.memory_virtual} {scorehud.memory_heap} {scorehud.memory_global}
+RankSystem:
+  {ranksystem.highest_rank} {ranksystem.ranks} {ranksystem.nametag}
+BedrockEconomy:
+  {bedrockeconomy.balance} {bedrockeconomy.amount}
+  {bedrockeconomy.position} {bedrockeconomy.decimals}
+
+5) COMMANDS (players)
+---------------------
+/scorehud on | off | about | help
+
+Restart the server after editing.
