@@ -1,0 +1,42 @@
+SCOREHUD TAGS
+
+ScoreHud
+  {scorehud.name}
+  {scorehud.online}
+  {scorehud.max_online}
+  {scorehud.tps}
+  {scorehud.load}
+  {scorehud.time}
+  {scorehud.date}
+  {scorehud.ping}
+  {scorehud.health}
+  {scorehud.max_health}
+  {scorehud.xp_level}
+  {scorehud.xp_progress}
+  {scorehud.xp_remainder}
+  {scorehud.xp_current_total}
+  {scorehud.x}
+  {scorehud.y}
+  {scorehud.z}
+  {scorehud.world_name}
+  {scorehud.world_folder_name}
+  {scorehud.world_player_count}
+  {scorehud.item_name}
+  {scorehud.item_count}
+  (memory, off by default)
+  {scorehud.memory_main_thread}
+  {scorehud.memory_total}
+  {scorehud.memory_virtual}
+  {scorehud.memory_heap}
+  {scorehud.memory_global}
+
+RankSystem
+  {ranksystem.highest_rank}
+  {ranksystem.ranks}
+  {ranksystem.nametag}
+
+BedrockEconomy
+  {bedrockeconomy.balance}
+  {bedrockeconomy.amount}
+  {bedrockeconomy.position}
+  {bedrockeconomy.decimals}
