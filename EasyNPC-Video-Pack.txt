@@ -1,0 +1,67 @@
+=== TITLE ===
+FREE NPC Plugin for PocketMine 5 (Any Mob + Look-At-Player + Easy UI Menus) | EasyNPC
+
+=== DESCRIPTION ===
+Want NPCs on your Minecraft Bedrock server without typing a hundred commands? EasyNPC is a FREE PocketMine-MP 5 plugin that does everything from simple menus.
+
+In this video I show you how to install it and make your first NPC in under a minute.
+
+FEATURES
+- Easy UI menus: type /npc and tap buttons, no commands to memorize
+- Turn an NPC into ANY Minecraft mob (80 in the list, or type any mob id)
+- NPCs look at you as you walk past
+- Human NPCs that copy your skin
+- Change size, baby version, name (colors and new lines supported)
+- Tap commands: run commands as console or as the player
+- Tap messages
+- Teleport to, clone and delete NPCs from the menu
+- NPCs stay after restarts
+
+HOW TO SET IT UP
+1. Download EasyNPC.phar from the Discord
+2. Put it in your server's /plugins folder
+3. Restart the server
+4. Type /npc in game
+
+NAME TIPS
+&a &6 &l = colors and bold
+\n = new line (example: &a&lFree Rank\n&7Tap To Claim)
+
+JOIN THE DISCORD (free plugin download): https://discord.gg/zxGMnpmj8Z
+
+Plugin made by cr3d1t aka credit.
+
+TIMESTAMPS
+0:00 Intro
+0:20 Install
+0:50 Create your first NPC
+1:40 Change the mob / size / baby
+2:30 Tap commands and messages
+3:30 Name colors and new lines
+
+#minecraft #pocketmine #minecraftbedrock #npc #minecraftplugin #pmmp #factions
+
+=== DISCORD MESSAGE (free plugins channel) ===
+@everyone NEW FREE PLUGIN: **EasyNPC** 🧍
+
+Make NPCs from simple menus, no commands needed. Type **/npc** and tap buttons.
+
+✅ Turn an NPC into ANY mob (80 in the list or type any mob id)
+✅ NPCs look at you when you walk by
+✅ Human NPCs with your skin
+✅ Size, baby mode, colored names, new lines with \n
+✅ Tap commands (console or player) and tap messages
+✅ Clone, teleport and delete from the menu
+✅ Saves after restart
+
+📥 Download below, drop in /plugins and restart
+🎥 Full tutorial on my YouTube: Cr3D1tYt
+
+Made by cr3d1t aka credit
+
+=== PINNED COMMENT ===
+🔥 Want the FREE EasyNPC plugin? Join the Discord and grab it from the free plugins channel: https://discord.gg/zxGMnpmj8Z
+Comment which mob you made your NPC and don't forget to like + subscribe! 🔔
+
+=== TAGS ===
+minecraft npc plugin, pocketmine npc plugin, pocketmine 5 plugins, minecraft bedrock server, free minecraft plugin, pmmp plugin, bedrock npc, factions server, minecraft server plugin, easy npc plugin
