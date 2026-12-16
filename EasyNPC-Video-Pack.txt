@@ -6,6 +6,8 @@ Want NPCs on your Minecraft Bedrock server without typing a hundred commands? Ea
 
 In this video I show you how to install it and make your first NPC in under a minute.
 
+🔓 FREE DOWNLOAD unlocks when this video hits 25 LIKES and 25 SUBSCRIBERS! Smash like + subscribe and it drops in the Discord.
+
 FEATURES
 - Easy UI menus: type /npc and tap buttons, no commands to memorize
 - Turn an NPC into ANY Minecraft mob (80 in the list, or type any mob id)
@@ -18,7 +20,7 @@ FEATURES
 - NPCs stay after restarts
 
 HOW TO SET IT UP
-1. Download EasyNPC.phar from the Discord
+1. Download EasyNPC.phar from the Discord (unlocks at 25 likes + 25 subs)
 2. Put it in your server's /plugins folder
 3. Restart the server
 4. Type /npc in game
@@ -27,7 +29,7 @@ NAME TIPS
 &a &6 &l = colors and bold
 \n = new line (example: &a&lFree Rank\n&7Tap To Claim)
 
-JOIN THE DISCORD (free plugin download): https://discord.gg/zxGMnpmj8Z
+JOIN THE DISCORD (free download drops at 25 likes + 25 subs): https://discord.gg/zxGMnpmj8Z
 
 Plugin made by cr3d1t aka credit.
 
@@ -54,14 +56,14 @@ Make NPCs from simple menus, no commands needed. Type **/npc** and tap buttons.
 ✅ Clone, teleport and delete from the menu
 ✅ Saves after restart
 
-📥 Download below, drop in /plugins and restart
+📥 Download unlocks when the video hits **25 likes + 25 subs**, then drop it in /plugins and restart
 🎥 Full tutorial on my YouTube: Cr3D1tYt
 
 Made by cr3d1t aka credit
 
 === PINNED COMMENT ===
-🔥 Want the FREE EasyNPC plugin? Join the Discord and grab it from the free plugins channel: https://discord.gg/zxGMnpmj8Z
-Comment which mob you made your NPC and don't forget to like + subscribe! 🔔
+🔥 FREE EasyNPC download unlocks at 25 LIKES + 25 SUBS! Like + subscribe 🔔, then join the Discord and grab it in the free plugins channel: https://discord.gg/zxGMnpmj8Z
+Comment which mob you'd turn your NPC into!
 
 === TAGS ===
 minecraft npc plugin, pocketmine npc plugin, pocketmine 5 plugins, minecraft bedrock server, free minecraft plugin, pmmp plugin, bedrock npc, factions server, minecraft server plugin, easy npc plugin
