@@ -1,0 +1,58 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "SMP Core (Behavior)",
+    "description": "SMP essentials: scoreboard, economy, shop, TPA, homes and ranks (Script API 2.x).",
+    "uuid": "b7640b79-b556-43f7-8140-73171f5e0d70",
+    "version": [
+      1,
+      0,
+      0
+    ],
+    "min_engine_version": [
+      1,
+      21,
+      100
+    ]
+  },
+  "modules": [
+    {
+      "type": "data",
+      "uuid": "039ef7f6-6723-47c8-a9c0-94c4d3ad62d6",
+      "version": [
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "type": "script",
+      "language": "javascript",
+      "uuid": "79d10076-0048-470a-a1e4-2d2bc657d9f8",
+      "entry": "scripts/main.js",
+      "version": [
+        1,
+        0,
+        0
+      ]
+    }
+  ],
+  "dependencies": [
+    {
+      "uuid": "1d2c9f68-823a-4145-a1a4-e83e15531aa9",
+      "version": [
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "module_name": "@minecraft/server",
+      "version": "2.1.0"
+    },
+    {
+      "module_name": "@minecraft/server-ui",
+      "version": "2.0.0"
+    }
+  ]
+}

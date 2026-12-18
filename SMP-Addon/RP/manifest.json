@@ -1,0 +1,39 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "SMP Core (Resources)",
+    "description": "Resource pack companion for SMP Core.",
+    "uuid": "1d2c9f68-823a-4145-a1a4-e83e15531aa9",
+    "version": [
+      1,
+      0,
+      0
+    ],
+    "min_engine_version": [
+      1,
+      21,
+      100
+    ]
+  },
+  "modules": [
+    {
+      "type": "resources",
+      "uuid": "e2b67e8b-b1a9-4b07-9201-377fc701f306",
+      "version": [
+        1,
+        0,
+        0
+      ]
+    }
+  ],
+  "dependencies": [
+    {
+      "uuid": "b7640b79-b556-43f7-8140-73171f5e0d70",
+      "version": [
+        1,
+        0,
+        0
+      ]
+    }
+  ]
+}
